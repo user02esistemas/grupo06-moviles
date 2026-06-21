@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+  <defs>
+    <style>
+      .bg { fill: #f4f7fb; }
+      .title { font: 700 34px Arial, sans-serif; fill: #15535a; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #6b7a80; }
+      .section { font: 700 18px Arial, sans-serif; fill: #15535a; }
+      .box { fill: #ffffff; stroke: #d4dee3; stroke-width: 2; rx: 14; }
+      .box2 { fill: #eaf1f3; stroke: #d4dee3; stroke-width: 2; rx: 14; }
+      .db { fill: #fff7e8; stroke: #d9b56c; stroke-width: 2; rx: 14; }
+      .ok { fill: #e8f5ee; stroke: #6fb08b; stroke-width: 2; rx: 14; }
+      .warn { fill: #fff0f0; stroke: #c96b6b; stroke-width: 2; rx: 14; }
+      .text { font: 400 16px Arial, sans-serif; fill: #18242a; }
+      .small { font: 400 14px Arial, sans-serif; fill: #42545a; }
+      .label { font: 700 15px Arial, sans-serif; fill: #18242a; }
+      .arrow { stroke: #1f6f78; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .arrow2 { stroke: #6b7a80; stroke-width: 2.5; fill: none; marker-end: url(#arrowGray); stroke-dasharray: 7 5; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#1f6f78" />
+    </marker>
+    <marker id="arrowGray" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#6b7a80" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="980"/>
+  <text class="title" x="60" y="62">BiblioTech - flujo general del proyecto Android</text>
+  <text class="subtitle" x="60" y="92">App movil Java + JDBC MariaDB: pantallas, DAO, DTO, conexion y tablas principales</text>
+
+  <text class="section" x="60" y="145">1. Acceso</text>
+  <rect class="box" x="60" y="165" width="250" height="95"/>
+  <text class="label" x="85" y="198">MainActivity</text>
+  <text class="text" x="85" y="226">Login: usuario y contrasena</text>
+  <text class="small" x="85" y="248">Hashea SHA-256 antes de validar</text>
+
+  <rect class="box2" x="380" y="165" width="260" height="95"/>
+  <text class="label" x="405" y="198">UsuarioDAO</text>
+  <text class="text" x="405" y="226">comprobarCredenciales()</text>
+  <text class="small" x="405" y="248">Consulta usuario + passwordHash</text>
+
+  <rect class="ok" x="710" y="165" width="250" height="95"/>
+  <text class="label" x="735" y="198">OpcionesActivity</text>
+  <text class="text" x="735" y="226">Menu principal</text>
+  <text class="small" x="735" y="248">Socios o Personal</text>
+
+  <path class="arrow" d="M310 212 H380"/>
+  <path class="arrow" d="M640 212 H710"/>
+
+  <text class="section" x="60" y="330">2. Gestion de socios</text>
+  <rect class="box" x="60" y="350" width="260" height="105"/>
+  <text class="label" x="85" y="383">SociosActivity</text>
+  <text class="text" x="85" y="411">Lista socios</text>
+  <text class="small" x="85" y="435">Tabla: carnet, nombre, DNI, estado</text>
+
+  <rect class="box" x="390" y="310" width="265" height="105"/>
+  <text class="label" x="415" y="343">registrar_socio</text>
+  <text class="text" x="415" y="371">Crea nuevo socio</text>
+  <text class="small" x="415" y="395">Valida nombre, apellido, DNI</text>
+
+  <rect class="box" x="390" y="450" width="265" height="105"/>
+  <text class="label" x="415" y="483">EditarSocioActivity</text>
+  <text class="text" x="415" y="511">Actualiza o elimina socio</text>
+  <text class="small" x="415" y="535">Carga estados SOC</text>
+
+  <rect class="box2" x="725" y="375" width="250" height="110"/>
+  <text class="label" x="750" y="408">SocioDAO</text>
+  <text class="text" x="750" y="436">listar / buscar</text>
+  <text class="text" x="750" y="461">registrar / actualizar / eliminar</text>
+
+  <path class="arrow" d="M960 260 C1010 295 1010 355 975 400"/>
+  <path class="arrow" d="M320 398 H390"/>
+  <path class="arrow" d="M655 363 C690 368 705 390 725 415"/>
+  <path class="arrow" d="M655 505 C690 500 705 465 725 450"/>
+
+  <text class="section" x="60" y="630">3. Gestion de personal y usuarios</text>
+  <rect class="box" x="60" y="650" width="260" height="105"/>
+  <text class="label" x="85" y="683">UsuariosActivity</text>
+  <text class="text" x="85" y="711">Lista personal</text>
+  <text class="small" x="85" y="735">Tabla: ID, nombre, rol, estado</text>
+
+  <rect class="box" x="390" y="610" width="285" height="115"/>
+  <text class="label" x="415" y="643">RegistrarUsuActivity</text>
+  <text class="text" x="415" y="671">Crea empleado + usuario</text>
+  <text class="small" x="415" y="695">Transaccion: todo o nada</text>
+
+  <rect class="box" x="390" y="765" width="285" height="115"/>
+  <text class="label" x="415" y="798">EditarUsuActivity</text>
+  <text class="text" x="415" y="826">Actualiza o elimina empleado</text>
+  <text class="small" x="415" y="850">Incluye cuenta y estados EMP/USR</text>
+
+  <rect class="box2" x="745" y="650" width="285" height="125"/>
+  <text class="label" x="770" y="683">PersonalDAO + UsuarioDAO</text>
+  <text class="text" x="770" y="711">Empleado y cuenta de acceso</text>
+  <text class="small" x="770" y="735">Estados: EMP activo = 17</text>
+  <text class="small" x="770" y="758">USR activo = 19</text>
+
+  <path class="arrow" d="M960 260 C1055 390 1080 535 1030 690"/>
+  <path class="arrow" d="M320 703 H390"/>
+  <path class="arrow" d="M675 668 C710 670 728 690 745 704"/>
+  <path class="arrow" d="M675 822 C715 810 730 760 745 735"/>
+
+  <text class="section" x="1080" y="330">4. Capa de datos</text>
+  <rect class="box2" x="1080" y="350" width="260" height="105"/>
+  <text class="label" x="1105" y="383">DTO</text>
+  <text class="text" x="1105" y="411">SocioDTO</text>
+  <text class="text" x="1105" y="436">PersonalDTO / UsuarioDTO</text>
+
+  <rect class="box2" x="1080" y="505" width="260" height="105"/>
+  <text class="label" x="1105" y="538">ConexionBD</text>
+  <text class="text" x="1105" y="566">JDBC MariaDB</text>
+  <text class="small" x="1105" y="590">192.168.1.7:3307 / bibliotech</text>
+
+  <rect class="db" x="1080" y="660" width="260" height="155"/>
+  <text class="label" x="1105" y="693">MariaDB - bibliotech</text>
+  <text class="text" x="1105" y="721">socio</text>
+  <text class="text" x="1105" y="746">empleado</text>
+  <text class="text" x="1105" y="771">usuario</text>
+  <text class="text" x="1105" y="796">estado</text>
+
+  <path class="arrow2" d="M975 430 H1030 C1060 430 1060 402 1080 402"/>
+  <path class="arrow" d="M975 430 H1035 C1065 430 1060 558 1080 558"/>
+  <path class="arrow" d="M1030 712 H1080"/>
+  <path class="arrow" d="M1210 610 V660"/>
+
+  <text class="section" x="60" y="920">Puntos clave para sustentar</text>
+  <text class="small" x="60" y="948">Las operaciones de red van en hilos secundarios. Los DAO usan PreparedStatement. Las pantallas envian DTO y reciben resultados. MariaDB protege duplicados con UNIQUE en DNI y username.</text>
+</svg>

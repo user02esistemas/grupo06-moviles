@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bibliotech_bg"
+    tools:context=".RegistrarUsuActivity">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registrar personal"
+            android:textColor="@color/bibliotech_primary_dark"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/login_panel_bg"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Datos del empleado"
+                android:textColor="@color/bibliotech_primary_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/txtNombre"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/login_field_bg"
+                android:hint="Nombre"
+                android:inputType="textPersonName"
+                android:singleLine="true"
+                android:textColor="@color/bibliotech_text"
+                android:textColorHint="@color/bibliotech_muted" />
+
+            <EditText
+                android:id="@+id/txtApellido"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/login_field_bg"
+                android:hint="Apellido"
+                android:inputType="textPersonName"
+                android:singleLine="true"
+                android:textColor="@color/bibliotech_text"
+                android:textColorHint="@color/bibliotech_muted" />
+
+            <EditText
+                android:id="@+id/txtDni"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/login_field_bg"
+                android:hint="DNI"
+                android:inputType="number"
+                android:maxLength="8"
+                android:singleLine="true"
+                android:textColor="@color/bibliotech_text"
+                android:textColorHint="@color/bibliotech_muted" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="Cuenta de usuario"
+                android:textColor="@color/bibliotech_primary_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/txtUser"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/login_field_bg"
+                android:hint="Usuario"
+                android:inputType="text"
+                android:singleLine="true"
+                android:textColor="@color/bibliotech_text"
+                android:textColorHint="@color/bibliotech_muted" />
+
+            <Spinner
+                android:id="@+id/spRol"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/login_field_bg" />
+
+            <EditText
+                android:id="@+id/txtPasswordHash"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/login_field_bg"
+                android:hint="Contrasena minima de 8 caracteres"
+                android:inputType="textPassword"
+                android:maxLength="32"
+                android:singleLine="true"
+                android:textColor="@color/bibliotech_text"
+                android:textColorHint="@color/bibliotech_muted" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCancelarUsu"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_secondary_bg"
+                    android:text="Cancelar"
+                    android:textAllCaps="false"
+                    android:textColor="@color/bibliotech_primary_dark"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnAgregarUsu"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/login_button_bg"
+                    android:text="Crear acceso"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="txtApellidoSoc" type="id" />
+    <item name="txtNombreSoc" type="id" />
+    <item name="txtDniSoc" type="id" />
+    <item name="txtEmailSoc" type="id" />
+    <item name="txtTelefonoSoc" type="id" />
+    <item name="txtLimiteSoc" type="id" />
+    <item name="btnCancelarSocio" type="id" />
+    <item name="btnRegistrarSocio" type="id" />
+</resources>
